@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "A381803.quadratic",
+    "A381803.gap",
+    "A381803.bands",
+    "A381803.residual_quadratic",
+    "A381803.cubic",
+    "A381803.second_cubic",
+    "A381803.uniform_shift",
+    "A381803.endpoints",
+    "A381803.ray_formula",
+    "A381803.outer_counts",
+    "A381803.inner_witnesses",
+    "A381803.fiber_16799",
+    "A381803.fiber_720719999"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
